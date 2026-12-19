@@ -1,6 +1,6 @@
 # Gavin Zheng
 
-I study computer science at the University of Pittsburgh. Most of what I've built is backend or AI work. I'm looking for a software engineering internship for summer 2027.
+I study computer science at the University of Pittsburgh. Most of what I've built is backend or AI work.
 
 ## Projects
 
@@ -19,5 +19,3 @@ A site for finding club events at Pitt, built with a student team. I wrote the f
 ## Tools
 
 I write Java, Python, SQL and JavaScript. I've used PostgreSQL, Django and FastAPI.
-
-You can reach me on [LinkedIn](https://www.linkedin.com/in/gavinzheng).
