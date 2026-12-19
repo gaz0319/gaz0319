@@ -1,7 +1,3 @@
-# Gavin Zheng
-
-I study computer science at the University of Pittsburgh. Most of what I've built is backend or AI work.
-
 ## Projects
 
 ### [Local Comic Translator](https://github.com/gaz0319/local-comic-translator)
