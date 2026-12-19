@@ -10,7 +10,9 @@ A Chrome extension that translates Korean, Japanese and Chinese comics on the pa
 
 ### [Heard!](https://github.com/jiazhenz026/heard-meeting)
 
-A meeting assistant I built with Jiazhen Zhang and Sam Gombiner at SteelHacks XIII. It transcribes the meeting, takes notes and looks up questions while people talk. We used FastAPI, React, NVIDIA Nemotron and the Claude Agent SDK.
+1st place, NVIDIA "Beyond the Chatbot" track, SteelHacks XIII.
+
+A meeting assistant I built with Jiazhen Zhang and Sam Gombiner. It transcribes the meeting, takes notes and looks up questions while people talk. We used FastAPI, React, NVIDIA Nemotron and the Claude Agent SDK.
 
 ### [Pitt Campus Events](https://github.com/gaz0319/1530)
 
