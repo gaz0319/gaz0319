@@ -1,20 +1,23 @@
-# Hi, I'm Gavin
+# Gavin Zheng
 
-I study computer science at the University of Pittsburgh. I like backend work and building with AI, and I'm looking for a **summer 2027 software engineering internship**.
+I study computer science at the University of Pittsburgh. Most of what I've built is backend or AI work. I'm looking for a software engineering internship for summer 2027.
 
 ## Projects
 
-**[Local Comic Translator](https://github.com/gaz0319/local-comic-translator)** · Python, JavaScript, ONNX, Ollama
-A Chrome extension that finds speech bubbles, translates them and redraws the page in English, using models that run on your own Mac.
+### [Local Comic Translator](https://github.com/gaz0319/local-comic-translator)
 
-**[Heard!](https://github.com/jiazhenz026/heard-meeting)** · Python, FastAPI, React, Claude Agent SDK, NVIDIA Nemotron
-A meeting assistant that joins the conversation, takes notes and researches questions live. Built with Jiazhen Zhang and Sam Gombiner at SteelHacks XIII.
+A Chrome extension that translates Korean, Japanese and Chinese comics on the page. A Python server on your Mac finds the speech bubbles and reads the text. A local language model translates it, and the extension draws the English inside the bubble.
 
-**[Pitt Campus Events](https://github.com/gaz0319/1530)** · Python, Django, JavaScript
-A team project for finding and filtering club events at Pitt.
+### [Heard!](https://github.com/jiazhenz026/heard-meeting)
 
-## Tools I use
+A meeting assistant I built with Jiazhen Zhang and Sam Gombiner at SteelHacks XIII. It transcribes the meeting, takes notes and looks up questions while people talk. We used FastAPI, React, NVIDIA Nemotron and the Claude Agent SDK.
 
-Java, Python, SQL, JavaScript, PostgreSQL, Django, FastAPI, Git
+### [Pitt Campus Events](https://github.com/gaz0319/1530)
 
-[LinkedIn](https://www.linkedin.com/in/gavinzheng)
+A site for finding club events at Pitt, built with a student team. I wrote the first Django backend and the search and filters on the event page.
+
+## Tools
+
+I write Java, Python, SQL and JavaScript. I've used PostgreSQL, Django and FastAPI.
+
+You can reach me on [LinkedIn](https://www.linkedin.com/in/gavinzheng).
