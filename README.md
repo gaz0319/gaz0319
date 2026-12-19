@@ -10,11 +10,11 @@ I study computer science at the University of Pittsburgh. Most of what I've buil
 
 A Chrome extension that translates Korean, Japanese and Chinese comics on the page. A Python server on your Mac finds the speech bubbles and reads the text. A local language model translates it, and the extension draws the English inside the bubble.
 
-### [Heard!](https://github.com/jiazhenz026/heard-meeting)
+### [Heard!](https://github.com/gaz0319/heard-meeting)
 
 **1st place, NVIDIA "Beyond the Chatbot" track, SteelHacks XIII**
 
-A meeting assistant I built with Jiazhen Zhang and Sam Gombiner. It transcribes the meeting, takes notes and looks up questions while people talk. We used FastAPI, React, NVIDIA Nemotron and the Claude Agent SDK.
+A meeting assistant I built with Jiazhen Zhang and Sam Gombiner. It transcribes the meeting, takes notes and looks up questions while people talk. I came up with the idea, tuned the speech timing and chose the AI model. We used FastAPI, React, NVIDIA Nemotron and the Claude Agent SDK.
 
 ### [Pitt Campus Events](https://github.com/gaz0319/1530)
 
